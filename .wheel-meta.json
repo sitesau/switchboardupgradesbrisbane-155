@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1111,
+  "structure": "umbrella",
+  "slug": "switchboardupgradesbrisbane-155",
+  "project": "switchboard-replacement-brisbane-myths-753a2e6df38c4b38f5d32edc",
+  "parent_t1_ref": "switchboardupgradesbrisbane-005",
+  "node_role": "buffer",
+  "money_target": "switchboardupgradesbrisbane.au",
+  "primary_kw": "switchboard replacement brisbane myths",
+  "intended_url": "https://aumedia.neocities.org/switchboard-replacement-brisbane-myths-753a2e6df38c4b38f5d32edc/",
+  "tier": "T2",
+  "writeback_nonce": "816262cb9da505cb",
+  "links": [
+    {
+      "target_url": "https://switchboard-replacement-brisbane-switchboardupgradesbris-19f919.gitlab.io/",
+      "anchor": "more on switchboard replacement brisbane",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
